@@ -1,16 +1,42 @@
-## Hi there 👋
+# Aleksy Pyrz
 
-<!--
-**casp24kom/casp24kom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems-oriented technical founder focused on decision propagation, stale-context detection, and execution alignment in engineering organizations.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building Kynlet at GPAP AI Labs.
+
+Kynlet explores how engineering teams detect stale context and downstream execution drift after product or technical decisions change.
+
+Current stage:
+- founder validation
+- architecture exploration
+- propagation reasoning research
+- YC and investor preparation
+
+## Background
+
+My background spans:
+- cloud engineering
+- deployment systems
+- platform operations
+- DevOps
+- solution architecture
+- enterprise delivery environments
+
+Across those environments, one recurring pattern kept appearing:
+
+Product and technical decisions changed faster than downstream execution context.
+
+Specs drifted.
+Tickets became stale.
+Implementation assumptions survived longer than they should.
+Teams continued building against outdated operational reality.
+
+Kynlet emerged from investigating that problem.
+
+## Public surfaces
+
+- GPAP AI Labs → https://github.com/gpapai-labs
+- Kynlet → https://github.com/gpapai-labs/kynlet-public
+- LinkedIn → https://linkedin.com/in/aleksypyrz
